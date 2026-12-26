@@ -10,23 +10,23 @@ class Unbrowser < Formula
   # downloading something that doesn't match.
   on_macos do
     on_arm do
-      url "https://github.com/protostatis/unbrowser/releases/download/v0.0.21/unbrowser-aarch64-apple-darwin.tar.gz"
-      sha256 "b236ba0c4cb4e85382ae55212b2f50d1c366506025ddc6ac00495fe464e473f1"
+      url "https://github.com/protostatis/unbrowser/releases/download/v0.0.22/unbrowser-aarch64-apple-darwin.tar.gz"
+      sha256 "5e4bf18bc24f9ef5db0ad2fbed84adda39a15f7d12c0d91bf000f50382e8e2fc"
     end
     on_intel do
-      url "https://github.com/protostatis/unbrowser/releases/download/v0.0.21/unbrowser-x86_64-apple-darwin.tar.gz"
-      sha256 "78e115e6b90f919af9ed0c002c906000a31e3f473725ea37ac09064146be1c6f"
+      url "https://github.com/protostatis/unbrowser/releases/download/v0.0.22/unbrowser-x86_64-apple-darwin.tar.gz"
+      sha256 "fdea681acbe62936883e9d6f0cad2d84b0c5ea2d7fb518fe8bb51eb2b2c9431d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/protostatis/unbrowser/releases/download/v0.0.21/unbrowser-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c6a36121a83f3eea36b0611e1c2fee22054869e42279ef233a9a2a9e0ad9792b"
+      url "https://github.com/protostatis/unbrowser/releases/download/v0.0.22/unbrowser-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "09bbba549f885fc475cfa106df7f3463cc56bec3c4e0b64f5c35c0b5e1a234cd"
     end
     on_arm do
-      url "https://github.com/protostatis/unbrowser/releases/download/v0.0.21/unbrowser-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "31d6a55698e1a389bd8b60ef389cbc60c252e6a2d703ee7c4fe0df505e2c4646"
+      url "https://github.com/protostatis/unbrowser/releases/download/v0.0.22/unbrowser-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1b434b9e330b50e3216366f8a93220fc2c614736000095292daba31b3d5056ae"
     end
   end
 
